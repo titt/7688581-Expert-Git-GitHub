@@ -11,8 +11,9 @@ Ces instructions permettent d'executer une copie du projet en local sur votre po
 Pour executer en local le projet Open Transport, vous devez au préalable installer :
 
 ```
-Voici les prerequis...
 
+Voici les prerequis:
+- lire le readme
 ```
 
 ### Installation
